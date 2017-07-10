@@ -63,17 +63,26 @@ The only one that I can think of is maybe using an api for all of the roots.
 
 #### Week 1
 _planning your app_
-Make all of the view controllers and layout of the app, make the user interface and do constraints. Make segues and connect all of the view controllers. Make iboutlets and ibactions for all buttons. 
+* Make all of the view controllers and layout of the app, make the user interface and do constraints. Make segues and connect all of the view controllers. Make iboutlets and ibactions for all buttons. 
+
+Hour 1-
+Hour 2-
+Hour 3-
+Hour 4-
+Hour 5-
+Hour 6-
+Hour 7-
+Hour 8-
 
 #### Week 2
 _finishing a usable build_
-Find an api for the roots and start to implement the api and import all of the roots. Start figuring out how i can make the flashcards switch from definition to word when clicked. 
+* Find an api for the roots and start to implement the api and import all of the roots. Start figuring out how i can make the flashcards switch from definition to word when clicked. 
 
 #### Week 3
-* [goals for the week]
+* Continue working on the flash cards making the UI better, once done with that I can star working on the quiz section of the app. 
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* 
 
 #### Week 5
 _starting the polish_
