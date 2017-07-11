@@ -52,7 +52,7 @@ The only one that I can think of is maybe using an api for all of the roots.
   * [list any other classes you will need]
 
 #### Data models
-* [list all Firebase data models your app will need]
+*
 
 [Back to top ^](#)
 
@@ -71,13 +71,13 @@ _planning your app_
 
 * 1.5 hours - Finish working on flipping cards in the deck, maybe add text too speech(Use code from the hackathon app)
 
-*2 hours - add swipe to go to the nest flash card. 
+*2 hours - add swipe to go to the next flash card. 
 
 * 1.5 hour - make it so that the card does not always pop up with the root on the front and definition on the back make it so that it randomizes whether the the definition or root is on the front. 
 
 * 1 hour - make an options menu and in the menu add a button where the user can set a timer for 1 minute so that they can compare the times that they got from previous times to he times that they just got. 
 
-* 2 hours - make the quiz feature.
+* 2 hours - 
 
 *1 hour - make the quiz randomly choose which is first the root or the definition
 
