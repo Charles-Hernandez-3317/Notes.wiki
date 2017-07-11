@@ -63,17 +63,33 @@ The only one that I can think of is maybe using an api for all of the roots.
 
 #### Week 1
 _planning your app_
-* Make all of the view controllers and layout of the app, make the user interface and do constraints. Make segues and connect all of the view controllers. Make iboutlets and ibactions for all buttons. 
+* 1.5hrs - Add view controllers for quiz section and start screen and flash cards section. Add buttons to go to the other screens and add labels and text fields. Connect the view controllers using segues and make swift files for each view controller. 
 
-Hour 1-
-Hour 2-
-Hour 3-
-Hour 4-
-Hour 5-
-Hour 6-
-Hour 7-
-Hour 8-
+* 1.5 hours - Start to code the buttons to change from the starting screen to the other screens flashcard screen, and quiz screen. Start putting info on the flashcards, figure out how I will have all the info randomly go on flash cards.
 
+* 2 hours - Start figuring out how to flip the cards with the definition on the opposite side of the card. 
+
+* 1.5 hours - Finish working on flipping cards in the deck, maybe add text too speech(Use code from the hackathon app)
+
+*2 hours - add swipe to go to the nest flash card. 
+
+* 1.5 hour - make it so that the card does not always pop up with the root on the front and definition on the back make it so that it randomizes whether the the definition or root is on the front. 
+
+* 1 hour - make an options menu and in the menu add a button where the user can set a timer for 1 minute so that they can compare the times that they got from previous times to he times that they just got. 
+
+* 2 hours - make the quiz feature.
+
+*1 hour - make the quiz randomly choose which is first the root or the definition
+
+* 1 hour - make another button that sets a timer for the quiz if you don't want unlimited time to complete the test to make a challenge. 
+
+* 1 hour - make a login for users
+
+*1 hour - make the users stayed logged in on the same device
+
+*1 hour - store points for each individual user 
+
+* 2.5 hours - make 
 #### Week 2
 _finishing a usable build_
 * Find an api for the roots and start to implement the api and import all of the roots. Start figuring out how i can make the flashcards switch from definition to word when clicked. 
