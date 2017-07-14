@@ -52,7 +52,7 @@ The only one that I can think of is maybe using an api for all of the roots.
   * [list any other classes you will need]
 
 #### Data models
-*
+*i will need a data model to store sets 
 
 [Back to top ^](#)
 
@@ -90,6 +90,13 @@ _planning your app_
 *1 hour - store points for each individual user 
 
 * 2.5 hours - make 
+
+
+Thursday - 
+1 hour - Finish making a table view controller were I can make new Card se
+
+Friday - 
+Set up the set views for the 
 #### Week 2
 _finishing a usable build_
 * Find an api for the roots and start to implement the api and import all of the roots. Start figuring out how i can make the flashcards switch from definition to word when clicked. 
