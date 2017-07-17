@@ -63,23 +63,18 @@ The only one that I can think of is maybe using an api for all of the roots.
 
 #### Week 1
 _planning your app_
+
+
+Friday - 
+Set up the set views for the 
+#### Week 2
+
 ~~
 * 1.5hrs - Add view controllers for quiz section and start screen and flash cards section. Add buttons to go to the other screens and add labels and text fields. Connect the view controllers using segues and make swift files for each view controller. 
 
 * 1.5 hours - Start to code the buttons to change from the starting screen to the other screens flashcard screen, and quiz screen. Start putting info on the flashcards, figure out how I will have all the info randomly go on flash cards.
 
 * 2 hours - Start figuring out how to flip the cards with the definition on the opposite side of the card. ~~
-
-
-
-Thursday - 
-1 hour - Finish making a table view controller were I can make new Card se
-
-Friday - 
-Set up the set views for the 
-#### Week 2
-_finishing a usable build_
-* Find an api for the roots and start to implement the api and import all of the roots. Start figuring out how i can make the flashcards switch from definition to word when clicked. 
 
 #### Week 3
 * Continue working on the flash cards making the UI better, once done with that I can star working on the quiz section of the app. 
