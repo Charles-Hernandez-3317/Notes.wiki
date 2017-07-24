@@ -110,6 +110,29 @@ _starting the polish_
 
 #### Week 6
 _submitting to the App Store_
+*2 hours - add swipe to go to the next flash card. 
+
+* 1.5 hour - make it so that the card does not always pop up with the root on the front and definition on the back make it so that it randomizes whether the the definition or root is on the front. 
+
+* 1 hour - make an options menu and in the menu add a button where the user can set a timer for 1 minute so that they can compare the times that they got from previous times to he times that they just got. 
+
+* 2 hours - 
+
+*1 hour - make the quiz randomly choose which is first the root or the definition
+
+* 1 hour - make another button that sets a timer for the quiz if you don't want unlimited time to complete the test to make a challenge. 
+
+* 1 hour - make a login for users
+
+*1 hour - make the users stayed logged in on the same device
+
+*1 hour - store points for each individual user 
+
+* 2.5 hours - make 
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
+
+#### Week 7 
+
+#### Week 8 
 
 [Back to top ^](#)
